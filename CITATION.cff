@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "CBMIR MATLAB: Delaunay Triangulation Segmentation + Hybrid Features for Lung CT Retrieval"
+authors:
+  - family-names: "Kugunavar"
+    given-names: "Sneha"
+  - family-names: "Prabhakar"
+    given-names: "C. J."
+identifiers:
+  - type: doi
+    value: 10.4018/JITR.2021040103
+repository-code: "https://github.com/<your-username>/<your-repo>"
+preferred-citation:
+  type: article
+  title: "Content-Based Medical Image Retrieval Using Delaunay Triangulation Segmentation Technique"
+  authors:
+    - family-names: "Kugunavar"
+      given-names: "Sneha"
+    - family-names: "Prabhakar"
+      given-names: "C. J."
+  doi: 10.4018/JITR.2021040103
+  journal: "Journal of Information Technology Research"
+  year: 2021
