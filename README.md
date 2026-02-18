@@ -73,7 +73,7 @@ This will generate a `.mat` file (feature database) that the GUI can load for re
 
 ## Notes for reproducibility
 - Requires MATLAB + Image Processing Toolbox (for typical DICOM/image ops).
-- If you publish results derived from restricted medical data, ensure you have redistribution rights for any data or derived feature files you upload.
+
 
 ## Citation
 If you use this code, cite the paper:
